@@ -1,0 +1,24 @@
+:root { 
+    box-sizing: border-box; 
+
+}
+
+.bg-image { 
+    width: 40vw;
+    height: auto;
+
+
+}
+
+body { 
+    display: flex;
+    font-size: calc(16px + 1vw);
+
+
+}
+.container { 
+    display: flex;
+    flex-direction: column;
+    justify-content: center   ;
+    gap: 10vh;
+}
