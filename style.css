@@ -1,24 +1,66 @@
-:root { 
+
+* { 
     box-sizing: border-box; 
+    margin: 0;
+    padding: 0;
 
 }
 
 .bg-image { 
+    position: relative;
+    left: 0;
+    top: 0;
     width: 40vw;
     height: auto;
+
 
 
 }
 
 body { 
-    display: flex;
-    font-size: calc(16px + 1vw);
+    position: relative;
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+
+
+
+    font-size: calc(4px + 1vw);
 
 
 }
-.container { 
+
+form { 
+    position: absolute;
+    right: 0;
+    top: 40vh;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    background-color: aliceblue;
+   
+    
+    width: 60vw;
+
+    
+
+}
+
+form > div {
     display: flex;
     flex-direction: column;
-    justify-content: center   ;
-    gap: 10vh;
+    
+
+
+
 }
+form:nth-child(2n+1){
+
+}
+form div:nth-child(2n) > input {
+
+
+
+}
+
