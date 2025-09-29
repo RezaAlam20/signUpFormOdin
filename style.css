@@ -1,10 +1,28 @@
+:root { 
+    --fontadjust : 1vw ; 
+    --formwidth : 60vw ;
+    --inputwidth : calc(max(10vw , 150px))
 
+
+    
+}
 * { 
     box-sizing: border-box; 
     margin: 0;
     padding: 0;
 
+
 }
+
+@font-face {
+    font-family: 'Norse';
+    src: url('./fonts/Norse-Bold.woff2') format('woff2'),
+        url('./fonts/Norse-Bold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
 
 .bg-image { 
     position: relative;
@@ -18,10 +36,12 @@
 }
 
 body { 
-    position: relative;
+    font-family: "Norse";
     margin: 0;
     padding: 0;
     width: 100vw;
+    display: flex;
+
 
 
 
@@ -29,38 +49,65 @@ body {
 
 
 }
+.formcontainer {
+    display: flex ;
+    flex-direction: column;
+    gap: 20px;
+
+    justify-content: center;
+    align-items: center;
+}
 
 form { 
-    position: absolute;
-    right: 0;
-    top: 40vh;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
+    background: linear-gradient( 90deg  ,
 
-    background-color: aliceblue;
+#fcfef9 ,#cfa53d);
+
+    display: flex;
+    justify-content: space-around;
+    
    
     
-    width: 60vw;
+    width: var(--formwidth);
+    height: auto ;
+    min-height: 40vh ;
 
     
 
 }
-
-form > div {
+form > div { 
     display: flex;
     flex-direction: column;
-    
+    justify-content: space-evenly;
+}
+form > div > div { 
+    display: flex ; 
+    flex-direction: column;
+}
 
+input { 
+    border: 2px solid #E5E7EB;
+    border-radius: 2px;
+}
+input:focus { 
+    outline: none ;
+    border: 2px solid #cfa53d;
 
 
 }
-form:nth-child(2n+1){
-
-}
-form div:nth-child(2n) > input {
-
-
-
+button { 
+    font-family:  inherit;
+    width: 10rem;
+    height: 2rem;
 }
 
+#password:invalid { 
+    border:2px solid red ; 
+
+}
+
+#confirmPass:invalid { 
+    border:2px solid red ; 
+    box-shadow: 1px 1px 4;
+
+}
